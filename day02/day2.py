@@ -1,7 +1,5 @@
 from pathlib import Path
 from collections import Counter
-from math import prod
-import heapq
 
 def read_file(input_path):
     ROOT = Path(__file__).resolve().parent
@@ -79,5 +77,7 @@ def part2(input_path):
         reconstructed_program, steps = go_far(line)
         print(f"Part 2: program {line} is reconstructed to {reconstructed_program} which result in {steps} steps")
 
+# part1("example.txt")
 part1("input.txt")
+# part2("example2.txt")
 part2("input.txt")
